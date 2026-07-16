@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: >-
+  If you use this skill in research, please cite it using the metadata below.
+  When ScanSci PDF supported full-text retrieval, please also cite that upstream
+  project as described in the README.
+title: Retrieve and Verify Literature
+type: software
+authors:
+  - family-names: Liang
+    given-names: Zeqi
+abstract: >-
+  A Codex skill for scholarly literature discovery, lawful full-text retrieval,
+  Zotero-aware deduplication, PDF auditing, and claim-level evidence verification.
+license: Apache-2.0
+repository-code: https://github.com/JackieLiang1111/retrieve-and-verify-literature
+url: https://github.com/JackieLiang1111/retrieve-and-verify-literature
+keywords:
+  - literature retrieval
+  - evidence verification
+  - research software
+  - Zotero
+  - PDF audit
+  - Codex skill
