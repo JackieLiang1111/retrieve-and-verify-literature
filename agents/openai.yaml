@@ -1,0 +1,4 @@
+interface:
+  display_name: "文献检索与证据核验"
+  short_description: "检索、合法下载并通读全文，联合Zotero建立可追溯证据链"
+  default_prompt: "使用 $retrieve-and-verify-literature 检索并合法获取全文，核对 Zotero 已有文献并建立逐条证据链。"
